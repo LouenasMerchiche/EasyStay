@@ -1,4 +1,4 @@
-# Algbnb
+# EasyStay
 
 Plateforme de reservation type Airbnb avec paiement Dahabiya sandbox, front web React/Vite, app mobile React Native et API Node/PostgreSQL.
 
